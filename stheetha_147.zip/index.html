@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Start Screen -->
+  <div id="startScreen">
+    <h1>Quiz Challenge</h1>
+    <p>Answer questions before time runs out!</p>
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <!-- Game Screen -->
+  <div id="gameScreen" class="hidden">
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <p>Score: <span id="score">0</span></p>
+    <p>Time Left: <span id="time">30</span>s</p>
+  </div>
+
+  <!-- Game Over Screen -->
+  <div id="gameOverScreen" class="hidden">
+    <h2>Game Over</h2>
+    <p>Your Score: <span id="finalScore"></span></p>
+    <button onclick="restartGame()">Replay</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
